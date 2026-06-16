@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Water</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Left Section -->
+        <div class="left-content">
+            <h1>Making a Difference with Charity: Water</h1>
+
+            <p>
+                How charity: water values student impact and
+                seeing real community change.
+            </p>
+
+            <img
+                src="logo.png"
+                alt="Charity Water Logo"
+                class="logo">
+        </div>
+
+        <!-- Right Section -->
+        <div class="right-content">
+
+            <button class="donate-btn">
+                Donate Now!
+            </button>
+
+            <img
+                src="community.jpg"
+                alt="Community Water Project"
+                class="project-image">
+
+        </div>
+
+    </div>
+
+</body>
+</html>
